@@ -5,8 +5,9 @@ from functools import lru_cache
 from pathlib import Path
 
 import numpy as np
-from fastapi import FastAPI
+from fastapi import FastAPI, HTTPException
 from fastapi.responses import FileResponse
+from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel
 
 from nexusrisk.cascade import baseline_rates, simulate
@@ -15,14 +16,11 @@ from nexusrisk.montecarlo import risk_profile, sample_scenarios
 from nexusrisk.network import HAZARDS, demo_network
 
 app = FastAPI(title="NexusRisk")
-UI = Path(__file__).parent / "ui" / "index.html"
+ROOT = Path(__file__).parent
+UI = ROOT / "ui" / "index.html"          # single-file fallback UI
+DIST = ROOT / "web" / "dist"             # React console (cd web && npm ci && npm run build)
 NET = demo_network()
 BASE = baseline_rates(NET)
-
-
-@app.get("/")
-def index():
-    return FileResponse(UI)
 
 
 @app.get("/api/network")
@@ -64,3 +62,21 @@ def cascade(s: Shock):
 def montecarlo(n: int = 200, days: int = 180, seed: int = 0, reroute: bool = True):
     sc = sample_scenarios(NET, n, days, seed)
     return risk_profile(NET, sc, days, reroute=reroute)
+
+
+# ------------------------------------------------------------------ console
+if (DIST / "index.html").exists():
+    app.mount("/assets", StaticFiles(directory=DIST / "assets"), name="assets")
+
+    @app.get("/{path:path}", include_in_schema=False)
+    def spa(path: str):
+        if path.startswith("api/"):
+            raise HTTPException(404)
+        f = (DIST / path).resolve()
+        if path and f.is_file() and DIST.resolve() in f.parents:
+            return FileResponse(f)
+        return FileResponse(DIST / "index.html")
+else:
+    @app.get("/", include_in_schema=False)
+    def index():
+        return FileResponse(UI)

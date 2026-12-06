@@ -17,9 +17,29 @@ The gap between the LP bound and the simulated loss puts a number on the **value
 ```bash
 pip install -e ".[ui,dev]"
 pytest -q
+cd web && npm ci && npm run build && cd ..   # React console (a single-file fallback UI ships in ui/)
 uvicorn server:app --port 8003      # http://localhost:8003
 ```
-The UI shows a tiered force graph coloured by Risk Exposure Index. Pick regions to shock and replay the cascade day by day (node colour = stock level). It also has a Monte Carlo loss histogram with VaR/CVaR and a TTS/REI table.
+The console lays the network out as a tier map (raw materials → assembly) with three lenses. **Exposure** tints each node by its Risk Exposure Index and ranks Time-to-Survive at an adjustable time-to-recover. **Cascade** lets you shut down regions or individual nodes, then replays the 90 days as nodes drain, with cumulative lost revenue. **Monte Carlo** shows the loss histogram with VaR/CVaR95 and the marginal loss by region.
+
+![NexusRisk console: a Taiwan shutdown cascading through the tier map](docs/console.png)
+
+Dev mode: `uvicorn server:app --port 8003` plus `cd web && npm run dev` (Vite proxies `/api`).
+
+## Console stack
+
+| Concern | Library |
+|---|---|
+| App | React 19, TypeScript, Vite |
+| Styling and components | Tailwind CSS v4, shadcn/ui (Base UI primitives: Tabs, Field, Card, Empty, HoverCard, ToggleGroup, Slider, Progress), lucide icons |
+| Tier map | React Flow + dagre |
+| Charts | Recharts through shadcn Chart (cascade losses, loss histogram, marginal loss by region) |
+| Tables | TanStack Table (sortable exposure ranking) |
+| Data | TanStack Query |
+| Command palette | cmdk (⌘K) |
+| Toasts | sonner |
+
+`server.py` serves `web/dist` with an SPA fallback and falls back to `ui/index.html` when it is missing. The API is unchanged.
 
 ## Properties checked by tests
 - The baseline network meets demand (LP loss ≈ 0)
