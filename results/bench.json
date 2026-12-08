@@ -1,0 +1,3217 @@
+{
+ "reference": {
+  "runs": 60,
+  "max_rel_diff": 2.1010324264246863e-14,
+  "reference_s_per_scenario": 0.05793622000007114,
+  "vector_s_per_scenario": 0.00079034584999863,
+  "speedup": 73.30489557219991
+ },
+ "bound": {
+  "disruptions": 150,
+  "days": 90,
+  "bound_held": {
+   "rigid": 150,
+   "reroute": 150,
+   "visibility": 150
+  },
+  "total_loss": {
+   "rigid": 2430434194.6091313,
+   "reroute": 2425002384.8551807,
+   "visibility": 2428111448.383196,
+   "lp": 1894585428.9522972
+  },
+  "with_loss": 67,
+  "reroute_better": 21,
+  "reroute_worse": 2,
+  "visibility_better": 17,
+  "visibility_worse": 8,
+  "lp_solve_s_median": 1.2762892000009742,
+  "rows": [
+   {
+    "regions": [],
+    "nodes": [
+     "EV-DE"
+    ],
+    "start": 29,
+    "duration": 28,
+    "severity": 0.77,
+    "rigid": 34771720.60811866,
+    "reroute": 34771720.60811866,
+    "visibility": 34771720.60811866,
+    "lp": 21721720.608118676,
+    "lp_s": 1.410618499998236
+   },
+   {
+    "regions": [
+     "Vietnam"
+    ],
+    "nodes": [],
+    "start": 20,
+    "duration": 12,
+    "severity": 0.87,
+    "rigid": 1831700.073927257,
+    "reroute": 1831700.073927257,
+    "visibility": 1831700.073927257,
+    "lp": 31700.0739272592,
+    "lp_s": 1.4147314000001643
+   },
+   {
+    "regions": [],
+    "nodes": [
+     "LI-CL",
+     "EV-DE"
+    ],
+    "start": 9,
+    "duration": 11,
+    "severity": 0.88,
+    "rigid": 10355572.384992957,
+    "reroute": 10355572.384992957,
+    "visibility": 10355572.384992957,
+    "lp": 6305572.384992955,
+    "lp_s": 1.242215499998565
+   },
+   {
+    "regions": [],
+    "nodes": [
+     "MB-VN",
+     "CO-CD",
+     "CA-CN"
+    ],
+    "start": 18,
+    "duration": 14,
+    "severity": 0.67,
+    "rigid": 0.0,
+    "reroute": 0.0,
+    "visibility": 0.0,
+    "lp": 0.0,
+    "lp_s": 1.1064423999996507
+   },
+   {
+    "regions": [
+     "Ukraine",
+     "Chile"
+    ],
+    "nodes": [],
+    "start": 22,
+    "duration": 28,
+    "severity": 0.62,
+    "rigid": 0.0,
+    "reroute": 0.0,
+    "visibility": 0.0,
+    "lp": 0.0,
+    "lp_s": 1.2351994999989984
+   },
+   {
+    "regions": [],
+    "nodes": [
+     "NE-US"
+    ],
+    "start": 3,
+    "duration": 18,
+    "severity": 0.64,
+    "rigid": 0.0,
+    "reroute": 0.0,
+    "visibility": 0.0,
+    "lp": 0.0,
+    "lp_s": 1.3990577000004123
+   },
+   {
+    "regions": [],
+    "nodes": [
+     "ECU-DE",
+     "MO-CN",
+     "FAB-US"
+    ],
+    "start": 13,
+    "duration": 30,
+    "severity": 0.71,
+    "rigid": 0.0,
+    "reroute": 0.0,
+    "visibility": 0.0,
+    "lp": 0.0,
+    "lp_s": 1.3451686000007612
+   },
+   {
+    "regions": [],
+    "nodes": [
+     "LT-CN",
+     "PCB-CN",
+     "BP-DE"
+    ],
+    "start": 2,
+    "duration": 49,
+    "severity": 0.8,
+    "rigid": 27095631.510127395,
+    "reroute": 27095631.510127395,
+    "visibility": 27095631.510127395,
+    "lp": 26825631.510127395,
+    "lp_s": 1.5685229999980947
+   },
+   {
+    "regions": [],
+    "nodes": [
+     "MG-CN",
+     "ECU-MX",
+     "RE-AU"
+    ],
+    "start": 28,
+    "duration": 13,
+    "severity": 0.91,
+    "rigid": 0.0,
+    "reroute": 0.0,
+    "visibility": 0.0,
+    "lp": 0.0,
+    "lp_s": 1.31164870000066
+   },
+   {
+    "regions": [
+     "Chile",
+     "USA"
+    ],
+    "nodes": [],
+    "start": 3,
+    "duration": 35,
+    "severity": 0.54,
+    "rigid": 35283446.18533963,
+    "reroute": 35283446.18533963,
+    "visibility": 35283446.18533963,
+    "lp": 34023446.18533962,
+    "lp_s": 1.2762872000021162
+   },
+   {
+    "regions": [],
+    "nodes": [
+     "CA-CN",
+     "LT-CN"
+    ],
+    "start": 19,
+    "duration": 77,
+    "severity": 0.56,
+    "rigid": 25066987.05897156,
+    "reroute": 25066987.05897156,
+    "visibility": 25066987.05897156,
+    "lp": 22501987.058971576,
+    "lp_s": 1.1866492999979528
+   },
+   {
+    "regions": [],
+    "nodes": [
+     "FAB-KR",
+     "CO-CD"
+    ],
+    "start": 12,
+    "duration": 40,
+    "severity": 0.74,
+    "rigid": 0.0,
+    "reroute": 0.0,
+    "visibility": 0.0,
+    "lp": 0.0,
+    "lp_s": 1.3154692999996769
+   },
+   {
+    "regions": [],
+    "nodes": [
+     "LI-CL",
+     "MO-CN",
+     "BC-CN"
+    ],
+    "start": 15,
+    "duration": 71,
+    "severity": 0.94,
+    "rigid": 64068292.81716254,
+    "reroute": 62863244.41054851,
+    "visibility": 49422519.16115101,
+    "lp": 6873480.1416150825,
+    "lp_s": 1.0485638999998628
+   },
+   {
+    "regions": [],
+    "nodes": [
+     "BC-KR",
+     "MEM-US"
+    ],
+    "start": 22,
+    "duration": 32,
+    "severity": 0.59,
+    "rigid": 0.0,
+    "reroute": 0.0,
+    "visibility": 0.0,
+    "lp": 0.0,
+    "lp_s": 1.5342725000009523
+   },
+   {
+    "regions": [],
+    "nodes": [
+     "ECU-DE"
+    ],
+    "start": 8,
+    "duration": 57,
+    "severity": 0.98,
+    "rigid": 7096475.232779478,
+    "reroute": 5924769.893760941,
+    "visibility": 0.0,
+    "lp": 0.0,
+    "lp_s": 1.5506764000019757
+   },
+   {
+    "regions": [],
+    "nodes": [
+     "PCB-CN",
+     "BP-MX",
+     "MB-CN"
+    ],
+    "start": 16,
+    "duration": 20,
+    "severity": 0.84,
+    "rigid": 0.0,
+    "reroute": 0.0,
+    "visibility": 0.0,
+    "lp": 0.0,
+    "lp_s": 1.3059863000016776
+   },
+   {
+    "regions": [],
+    "nodes": [
+     "WF-JP",
+     "BP-US",
+     "MG-CN"
+    ],
+    "start": 17,
+    "duration": 49,
+    "severity": 0.79,
+    "rigid": 0.0,
+    "reroute": 0.0,
+    "visibility": 24837950.871920113,
+    "lp": 0.0,
+    "lp_s": 1.5290807999990648
+   },
+   {
+    "regions": [
+     "Japan",
+     "USA"
+    ],
+    "nodes": [],
+    "start": 9,
+    "duration": 16,
+    "severity": 0.99,
+    "rigid": 33114619.591245867,
+    "reroute": 33114619.591245867,
+    "visibility": 33114619.591245867,
+    "lp": 29334619.59124586,
+    "lp_s": 1.2655752999999095
+   },
+   {
+    "regions": [],
+    "nodes": [
+     "LI-CL",
+     "MEM-KR"
+    ],
+    "start": 22,
+    "duration": 79,
+    "severity": 0.79,
+    "rigid": 10731913.700821184,
+    "reroute": 10725913.713393178,
+    "visibility": 10635913.902726231,
+    "lp": 8674511.960633114,
+    "lp_s": 1.308775000001333
+   },
+   {
+    "regions": [
+     "China",
+     "Germany"
+    ],
+    "nodes": [],
+    "start": 17,
+    "duration": 23,
+    "severity": 0.79,
+    "rigid": 37744185.71899536,
+    "reroute": 37744185.71899536,
+    "visibility": 37744185.71899536,
+    "lp": 27799185.71899536,
+    "lp_s": 1.1275666000001365
+   },
+   {
+    "regions": [],
+    "nodes": [
+     "CO-CD",
+     "EV-US",
+     "RE-CN"
+    ],
+    "start": 16,
+    "duration": 62,
+    "severity": 0.59,
+    "rigid": 83139937.28784046,
+    "reroute": 83139937.28784046,
+    "visibility": 83139937.28784046,
+    "lp": 76419937.28784047,
+    "lp_s": 1.333397000002151
+   },
+   {
+    "regions": [
+     "Australia",
+     "Taiwan"
+    ],
+    "nodes": [],
+    "start": 8,
+    "duration": 16,
+    "severity": 0.7,
+    "rigid": 0.0,
+    "reroute": 0.0,
+    "visibility": 0.0,
+    "lp": 0.0,
+    "lp_s": 1.1703377999983786
+   },
+   {
+    "regions": [],
+    "nodes": [
+     "FAB-KR"
+    ],
+    "start": 17,
+    "duration": 74,
+    "severity": 0.88,
+    "rigid": 0.0,
+    "reroute": 0.0,
+    "visibility": 0.0,
+    "lp": 0.0,
+    "lp_s": 1.1758242000032624
+   },
+   {
+    "regions": [],
+    "nodes": [
+     "RE-AU"
+    ],
+    "start": 17,
+    "duration": 15,
+    "severity": 0.54,
+    "rigid": 0.0,
+    "reroute": 0.0,
+    "visibility": 0.0,
+    "lp": 0.0,
+    "lp_s": 1.3969668999998248
+   },
+   {
+    "regions": [],
+    "nodes": [
+     "LT-CN",
+     "FAB-KR",
+     "PCB-CN"
+    ],
+    "start": 7,
+    "duration": 57,
+    "severity": 0.66,
+    "rigid": 24542860.59806919,
+    "reroute": 24542860.59806919,
+    "visibility": 24542860.59806919,
+    "lp": 23597860.598069195,
+    "lp_s": 1.0936941999971168
+   },
+   {
+    "regions": [],
+    "nodes": [
+     "FAB-TW"
+    ],
+    "start": 22,
+    "duration": 46,
+    "severity": 0.89,
+    "rigid": 0.0,
+    "reroute": 0.0,
+    "visibility": 0.0,
+    "lp": 0.0,
+    "lp_s": 1.2841748999999254
+   },
+   {
+    "regions": [
+     "Korea"
+    ],
+    "nodes": [],
+    "start": 7,
+    "duration": 24,
+    "severity": 0.9,
+    "rigid": 0.0,
+    "reroute": 0.0,
+    "visibility": 0.0,
+    "lp": 0.0,
+    "lp_s": 0.8953071000032651
+   },
+   {
+    "regions": [
+     "Korea",
+     "Ukraine"
+    ],
+    "nodes": [],
+    "start": 7,
+    "duration": 78,
+    "severity": 0.9,
+    "rigid": 33097837.287974004,
+    "reroute": 33091837.287974022,
+    "visibility": 37788802.32070797,
+    "lp": 32008771.447618764,
+    "lp_s": 1.0314538999991782
+   },
+   {
+    "regions": [
+     "Taiwan",
+     "Japan"
+    ],
+    "nodes": [],
+    "start": 22,
+    "duration": 56,
+    "severity": 0.96,
+    "rigid": 0.0,
+    "reroute": 0.0,
+    "visibility": 0.0,
+    "lp": 0.0,
+    "lp_s": 1.5277773000016168
+   },
+   {
+    "regions": [
+     "Chile",
+     "USA"
+    ],
+    "nodes": [],
+    "start": 15,
+    "duration": 33,
+    "severity": 1.0,
+    "rigid": 83248844.19588153,
+    "reroute": 83248844.19588153,
+    "visibility": 83248844.19588153,
+    "lp": 76948844.19588153,
+    "lp_s": 1.177866999998514
+   },
+   {
+    "regions": [],
+    "nodes": [
+     "FAB-KR"
+    ],
+    "start": 0,
+    "duration": 40,
+    "severity": 0.94,
+    "rigid": 0.0,
+    "reroute": 0.0,
+    "visibility": 0.0,
+    "lp": 0.0,
+    "lp_s": 1.3748780999994779
+   },
+   {
+    "regions": [
+     "Mexico",
+     "DRC"
+    ],
+    "nodes": [],
+    "start": 28,
+    "duration": 66,
+    "severity": 0.66,
+    "rigid": 14579078.893735163,
+    "reroute": 13845357.932120023,
+    "visibility": 7556602.107198051,
+    "lp": 0.0,
+    "lp_s": 1.2018158999999287
+   },
+   {
+    "regions": [],
+    "nodes": [
+     "MG-CN",
+     "NE-UA",
+     "BC-JP"
+    ],
+    "start": 12,
+    "duration": 48,
+    "severity": 0.56,
+    "rigid": 0.0,
+    "reroute": 0.0,
+    "visibility": 0.0,
+    "lp": 0.0,
+    "lp_s": 1.2806773999982397
+   },
+   {
+    "regions": [
+     "Australia"
+    ],
+    "nodes": [],
+    "start": 13,
+    "duration": 62,
+    "severity": 0.93,
+    "rigid": 0.0,
+    "reroute": 0.0,
+    "visibility": 0.0,
+    "lp": 0.0,
+    "lp_s": 1.406802500001504
+   },
+   {
+    "regions": [
+     "Taiwan"
+    ],
+    "nodes": [],
+    "start": 8,
+    "duration": 68,
+    "severity": 0.99,
+    "rigid": 21109579.543221343,
+    "reroute": 19914324.874316696,
+    "visibility": 349489.6791014863,
+    "lp": 0.0,
+    "lp_s": 1.412275700000464
+   },
+   {
+    "regions": [],
+    "nodes": [
+     "MG-JP"
+    ],
+    "start": 9,
+    "duration": 79,
+    "severity": 0.99,
+    "rigid": 0.0,
+    "reroute": 0.0,
+    "visibility": 0.0,
+    "lp": 0.0,
+    "lp_s": 1.6667248000012478
+   },
+   {
+    "regions": [],
+    "nodes": [
+     "MO-CN",
+     "FAB-US"
+    ],
+    "start": 5,
+    "duration": 43,
+    "severity": 0.93,
+    "rigid": 15122062.903422484,
+    "reroute": 14162988.687269354,
+    "visibility": 3511896.0089361523,
+    "lp": 0.0,
+    "lp_s": 1.2567634000006365
+   },
+   {
+    "regions": [],
+    "nodes": [
+     "CA-CN",
+     "MO-DE",
+     "LT-CN"
+    ],
+    "start": 26,
+    "duration": 16,
+    "severity": 0.7,
+    "rigid": 3909732.976332941,
+    "reroute": 3909732.976332941,
+    "visibility": 3909732.976332941,
+    "lp": 399732.97633293876,
+    "lp_s": 1.1793084000019007
+   },
+   {
+    "regions": [
+     "Japan"
+    ],
+    "nodes": [],
+    "start": 0,
+    "duration": 40,
+    "severity": 0.71,
+    "rigid": 0.0,
+    "reroute": 0.0,
+    "visibility": 0.0,
+    "lp": 0.0,
+    "lp_s": 1.3261572000010347
+   },
+   {
+    "regions": [],
+    "nodes": [
+     "EV-DE",
+     "CA-KR",
+     "RE-AU"
+    ],
+    "start": 10,
+    "duration": 68,
+    "severity": 0.95,
+    "rigid": 132726353.12181318,
+    "reroute": 132726353.12181318,
+    "visibility": 132726353.12181318,
+    "lp": 128226353.1218132,
+    "lp_s": 1.2386961999982304
+   },
+   {
+    "regions": [],
+    "nodes": [
+     "LI-AU",
+     "RE-AU"
+    ],
+    "start": 19,
+    "duration": 50,
+    "severity": 0.91,
+    "rigid": 0.0,
+    "reroute": 0.0,
+    "visibility": 0.0,
+    "lp": 0.0,
+    "lp_s": 1.2962709999992512
+   },
+   {
+    "regions": [],
+    "nodes": [
+     "ECU-DE"
+    ],
+    "start": 15,
+    "duration": 80,
+    "severity": 0.68,
+    "rigid": 0.0,
+    "reroute": 0.0,
+    "visibility": 0.0,
+    "lp": 0.0,
+    "lp_s": 1.1182133000002068
+   },
+   {
+    "regions": [
+     "Germany"
+    ],
+    "nodes": [],
+    "start": 21,
+    "duration": 63,
+    "severity": 0.72,
+    "rigid": 83256420.65454897,
+    "reroute": 83256420.65454897,
+    "visibility": 83256420.65454897,
+    "lp": 73806420.654549,
+    "lp_s": 1.1114328999974532
+   },
+   {
+    "regions": [],
+    "nodes": [
+     "BC-CN",
+     "MO-CN",
+     "RE-AU"
+    ],
+    "start": 29,
+    "duration": 23,
+    "severity": 0.93,
+    "rigid": 0.0,
+    "reroute": 0.0,
+    "visibility": 0.0,
+    "lp": 0.0,
+    "lp_s": 1.1249519999983022
+   },
+   {
+    "regions": [],
+    "nodes": [
+     "FAB-KR"
+    ],
+    "start": 18,
+    "duration": 73,
+    "severity": 0.54,
+    "rigid": 0.0,
+    "reroute": 0.0,
+    "visibility": 0.0,
+    "lp": 0.0,
+    "lp_s": 1.348263700001553
+   },
+   {
+    "regions": [],
+    "nodes": [
+     "BC-CN"
+    ],
+    "start": 17,
+    "duration": 22,
+    "severity": 0.84,
+    "rigid": 0.0,
+    "reroute": 0.0,
+    "visibility": 0.0,
+    "lp": 0.0,
+    "lp_s": 1.1775001999994856
+   },
+   {
+    "regions": [
+     "DRC",
+     "Mexico"
+    ],
+    "nodes": [],
+    "start": 10,
+    "duration": 24,
+    "severity": 0.76,
+    "rigid": 0.0,
+    "reroute": 0.0,
+    "visibility": 0.0,
+    "lp": 0.0,
+    "lp_s": 1.2296994000025734
+   },
+   {
+    "regions": [
+     "Chile",
+     "Mexico"
+    ],
+    "nodes": [],
+    "start": 5,
+    "duration": 66,
+    "severity": 0.78,
+    "rigid": 50097471.724138334,
+    "reroute": 49636142.807207376,
+    "visibility": 46296160.15102673,
+    "lp": 5686094.573656984,
+    "lp_s": 1.3579906999984814
+   },
+   {
+    "regions": [
+     "Japan",
+     "Korea"
+    ],
+    "nodes": [],
+    "start": 4,
+    "duration": 60,
+    "severity": 0.86,
+    "rigid": 19703503.472946573,
+    "reroute": 22471312.011404227,
+    "visibility": 24282625.208791994,
+    "lp": 13052948.887786865,
+    "lp_s": 0.7315734000003431
+   },
+   {
+    "regions": [],
+    "nodes": [
+     "CO-CD",
+     "MEM-US",
+     "CA-KR"
+    ],
+    "start": 3,
+    "duration": 50,
+    "severity": 0.7,
+    "rigid": 0.0,
+    "reroute": 0.0,
+    "visibility": 0.0,
+    "lp": 0.0,
+    "lp_s": 1.0654603999973915
+   },
+   {
+    "regions": [],
+    "nodes": [
+     "MB-VN",
+     "WF-JP",
+     "CO-CD"
+    ],
+    "start": 20,
+    "duration": 59,
+    "severity": 0.57,
+    "rigid": 0.0,
+    "reroute": 0.0,
+    "visibility": 0.0,
+    "lp": 0.0,
+    "lp_s": 1.326597600000241
+   },
+   {
+    "regions": [
+     "Taiwan"
+    ],
+    "nodes": [],
+    "start": 12,
+    "duration": 73,
+    "severity": 0.67,
+    "rigid": 0.0,
+    "reroute": 0.0,
+    "visibility": 0.0,
+    "lp": 0.0,
+    "lp_s": 1.222323800000595
+   },
+   {
+    "regions": [
+     "USA",
+     "DRC"
+    ],
+    "nodes": [],
+    "start": 26,
+    "duration": 43,
+    "severity": 0.63,
+    "rigid": 59244277.54795094,
+    "reroute": 59244277.54795094,
+    "visibility": 59244277.54795094,
+    "lp": 48324277.547950886,
+    "lp_s": 1.2446001000025717
+   },
+   {
+    "regions": [
+     "Australia",
+     "China"
+    ],
+    "nodes": [],
+    "start": 13,
+    "duration": 23,
+    "severity": 0.99,
+    "rigid": 14436442.959389348,
+    "reroute": 14436442.959389348,
+    "visibility": 14436442.959389348,
+    "lp": 12681442.959389351,
+    "lp_s": 0.9262966999995115
+   },
+   {
+    "regions": [
+     "Japan",
+     "Germany"
+    ],
+    "nodes": [],
+    "start": 25,
+    "duration": 26,
+    "severity": 0.87,
+    "rigid": 38881325.947638124,
+    "reroute": 38881325.947638124,
+    "visibility": 38881325.947638124,
+    "lp": 27631325.94763811,
+    "lp_s": 1.121339799999987
+   },
+   {
+    "regions": [],
+    "nodes": [
+     "MO-CN"
+    ],
+    "start": 9,
+    "duration": 15,
+    "severity": 0.68,
+    "rigid": 0.0,
+    "reroute": 0.0,
+    "visibility": 0.0,
+    "lp": 0.0,
+    "lp_s": 1.1721515999997791
+   },
+   {
+    "regions": [],
+    "nodes": [
+     "MB-VN",
+     "LI-AU",
+     "MG-CN"
+    ],
+    "start": 11,
+    "duration": 77,
+    "severity": 0.58,
+    "rigid": 0.0,
+    "reroute": 0.0,
+    "visibility": 0.0,
+    "lp": 0.0,
+    "lp_s": 1.371459000001778
+   },
+   {
+    "regions": [],
+    "nodes": [
+     "ECU-DE"
+    ],
+    "start": 23,
+    "duration": 37,
+    "severity": 0.73,
+    "rigid": 0.0,
+    "reroute": 0.0,
+    "visibility": 0.0,
+    "lp": 0.0,
+    "lp_s": 1.700910899999144
+   },
+   {
+    "regions": [],
+    "nodes": [
+     "BP-DE"
+    ],
+    "start": 16,
+    "duration": 69,
+    "severity": 0.88,
+    "rigid": 5027868.336852288,
+    "reroute": 4741372.788270589,
+    "visibility": 24960376.305519264,
+    "lp": 0.0,
+    "lp_s": 1.7392171999999846
+   },
+   {
+    "regions": [],
+    "nodes": [
+     "MB-VN",
+     "MEM-US"
+    ],
+    "start": 3,
+    "duration": 22,
+    "severity": 0.87,
+    "rigid": 0.0,
+    "reroute": 0.0,
+    "visibility": 0.0,
+    "lp": 0.0,
+    "lp_s": 1.3299521999979333
+   },
+   {
+    "regions": [
+     "Vietnam",
+     "Germany"
+    ],
+    "nodes": [],
+    "start": 27,
+    "duration": 24,
+    "severity": 0.97,
+    "rigid": 48885750.62376727,
+    "reroute": 48885750.62376727,
+    "visibility": 48885750.62376727,
+    "lp": 34305750.62376728,
+    "lp_s": 1.106130200001644
+   },
+   {
+    "regions": [
+     "Australia"
+    ],
+    "nodes": [],
+    "start": 28,
+    "duration": 32,
+    "severity": 1.0,
+    "rigid": 0.0,
+    "reroute": 0.0,
+    "visibility": 0.0,
+    "lp": 0.0,
+    "lp_s": 1.3209253999993962
+   },
+   {
+    "regions": [
+     "USA"
+    ],
+    "nodes": [],
+    "start": 14,
+    "duration": 22,
+    "severity": 0.79,
+    "rigid": 37266575.2852403,
+    "reroute": 38647047.782722265,
+    "visibility": 35952543.99334803,
+    "lp": 30072543.993348055,
+    "lp_s": 1.4929308999999193
+   },
+   {
+    "regions": [],
+    "nodes": [
+     "BP-MX",
+     "MB-CN"
+    ],
+    "start": 16,
+    "duration": 50,
+    "severity": 0.99,
+    "rigid": 17154700.847800404,
+    "reroute": 16999101.737953022,
+    "visibility": 22316064.951344468,
+    "lp": 9000037.076942375,
+    "lp_s": 1.2185602999998082
+   },
+   {
+    "regions": [],
+    "nodes": [
+     "ECU-MX"
+    ],
+    "start": 3,
+    "duration": 73,
+    "severity": 0.82,
+    "rigid": 70204723.13335496,
+    "reroute": 69724044.91752678,
+    "visibility": 67969541.01312613,
+    "lp": 33016345.248379767,
+    "lp_s": 1.1183151000004727
+   },
+   {
+    "regions": [
+     "Korea"
+    ],
+    "nodes": [],
+    "start": 29,
+    "duration": 26,
+    "severity": 0.89,
+    "rigid": 0.0,
+    "reroute": 0.0,
+    "visibility": 0.0,
+    "lp": 0.0,
+    "lp_s": 1.203637800001161
+   },
+   {
+    "regions": [
+     "Korea"
+    ],
+    "nodes": [],
+    "start": 15,
+    "duration": 48,
+    "severity": 0.84,
+    "rigid": 3414885.987449092,
+    "reroute": 3405335.4880532725,
+    "visibility": 3321326.556823477,
+    "lp": 0.0,
+    "lp_s": 1.0384422999995877
+   },
+   {
+    "regions": [],
+    "nodes": [
+     "CA-KR",
+     "PCB-VN",
+     "RE-CN"
+    ],
+    "start": 10,
+    "duration": 53,
+    "severity": 0.85,
+    "rigid": 0.0,
+    "reroute": 0.0,
+    "visibility": 0.0,
+    "lp": 0.0,
+    "lp_s": 1.4049296000011964
+   },
+   {
+    "regions": [],
+    "nodes": [
+     "FAB-US",
+     "BP-DE",
+     "MO-DE"
+    ],
+    "start": 18,
+    "duration": 30,
+    "severity": 0.61,
+    "rigid": 0.0,
+    "reroute": 0.0,
+    "visibility": 0.0,
+    "lp": 0.0,
+    "lp_s": 1.264719700000569
+   },
+   {
+    "regions": [],
+    "nodes": [
+     "BP-US",
+     "NE-UA",
+     "WF-DE"
+    ],
+    "start": 0,
+    "duration": 57,
+    "severity": 0.77,
+    "rigid": 2988744.082131193,
+    "reroute": 2336135.1418927214,
+    "visibility": 30978871.449732274,
+    "lp": 0.0,
+    "lp_s": 1.2533188000015798
+   },
+   {
+    "regions": [],
+    "nodes": [
+     "MO-DE",
+     "FAB-TW",
+     "FAB-KR"
+    ],
+    "start": 9,
+    "duration": 21,
+    "severity": 0.86,
+    "rigid": 0.0,
+    "reroute": 0.0,
+    "visibility": 0.0,
+    "lp": 0.0,
+    "lp_s": 1.3253571999994165
+   },
+   {
+    "regions": [],
+    "nodes": [
+     "BP-DE"
+    ],
+    "start": 8,
+    "duration": 36,
+    "severity": 0.79,
+    "rigid": 0.0,
+    "reroute": 0.0,
+    "visibility": 0.0,
+    "lp": 0.0,
+    "lp_s": 1.1570225000032224
+   },
+   {
+    "regions": [],
+    "nodes": [
+     "EV-DE"
+    ],
+    "start": 25,
+    "duration": 37,
+    "severity": 0.58,
+    "rigid": 30730893.47069688,
+    "reroute": 30730893.47069688,
+    "visibility": 30730893.47069688,
+    "lp": 19480893.47069687,
+    "lp_s": 1.2762911999998323
+   },
+   {
+    "regions": [],
+    "nodes": [
+     "LI-AU",
+     "MB-CN",
+     "LT-VN"
+    ],
+    "start": 5,
+    "duration": 55,
+    "severity": 0.89,
+    "rigid": 20479696.26862423,
+    "reroute": 20133079.397438068,
+    "visibility": 20208154.922071822,
+    "lp": 18464350.56117735,
+    "lp_s": 1.042990899997676
+   },
+   {
+    "regions": [],
+    "nodes": [
+     "MG-CN",
+     "WF-DE"
+    ],
+    "start": 29,
+    "duration": 45,
+    "severity": 0.91,
+    "rigid": 0.0,
+    "reroute": 0.0,
+    "visibility": 0.0,
+    "lp": 0.0,
+    "lp_s": 1.35939000000144
+   },
+   {
+    "regions": [
+     "Australia"
+    ],
+    "nodes": [],
+    "start": 16,
+    "duration": 49,
+    "severity": 0.6,
+    "rigid": 0.0,
+    "reroute": 0.0,
+    "visibility": 0.0,
+    "lp": 0.0,
+    "lp_s": 1.3599025000003166
+   },
+   {
+    "regions": [
+     "Taiwan",
+     "Vietnam"
+    ],
+    "nodes": [],
+    "start": 24,
+    "duration": 38,
+    "severity": 0.65,
+    "rigid": 7157223.455326598,
+    "reroute": 7157223.455326598,
+    "visibility": 7157223.455326598,
+    "lp": 4997223.455326604,
+    "lp_s": 1.149353600001632
+   },
+   {
+    "regions": [
+     "DRC",
+     "Vietnam"
+    ],
+    "nodes": [],
+    "start": 19,
+    "duration": 47,
+    "severity": 0.68,
+    "rigid": 10269381.109081516,
+    "reroute": 10269381.109081516,
+    "visibility": 10269381.109081516,
+    "lp": 8559381.109081516,
+    "lp_s": 1.2009653000022809
+   },
+   {
+    "regions": [],
+    "nodes": [
+     "MEM-US",
+     "LT-VN",
+     "PCB-VN"
+    ],
+    "start": 9,
+    "duration": 54,
+    "severity": 0.8,
+    "rigid": 15649942.579261735,
+    "reroute": 15649942.579261735,
+    "visibility": 15649942.579261735,
+    "lp": 14839942.57926173,
+    "lp_s": 1.231046699998842
+   },
+   {
+    "regions": [
+     "DRC",
+     "China"
+    ],
+    "nodes": [],
+    "start": 29,
+    "duration": 53,
+    "severity": 0.81,
+    "rigid": 30154297.04511365,
+    "reroute": 30154297.04511365,
+    "visibility": 30154297.04511365,
+    "lp": 26239297.045113638,
+    "lp_s": 1.1067451999988407
+   },
+   {
+    "regions": [
+     "Korea"
+    ],
+    "nodes": [],
+    "start": 16,
+    "duration": 79,
+    "severity": 0.71,
+    "rigid": 9925187.978222515,
+    "reroute": 9919187.977338754,
+    "visibility": 9817187.98249388,
+    "lp": 7911421.023927685,
+    "lp_s": 1.2782117999995535
+   },
+   {
+    "regions": [],
+    "nodes": [
+     "CO-CD",
+     "WF-DE"
+    ],
+    "start": 13,
+    "duration": 76,
+    "severity": 0.63,
+    "rigid": 0.0,
+    "reroute": 0.0,
+    "visibility": 0.0,
+    "lp": 0.0,
+    "lp_s": 1.2959212999994634
+   },
+   {
+    "regions": [
+     "Japan"
+    ],
+    "nodes": [],
+    "start": 7,
+    "duration": 22,
+    "severity": 0.99,
+    "rigid": 0.0,
+    "reroute": 0.0,
+    "visibility": 0.0,
+    "lp": 0.0,
+    "lp_s": 1.2864728000022296
+   },
+   {
+    "regions": [],
+    "nodes": [
+     "EV-DE",
+     "LI-AU"
+    ],
+    "start": 1,
+    "duration": 46,
+    "severity": 0.92,
+    "rigid": 82311778.44651234,
+    "reroute": 82311778.44651234,
+    "visibility": 82311778.44651234,
+    "lp": 81861778.44651233,
+    "lp_s": 1.263950799999293
+   },
+   {
+    "regions": [],
+    "nodes": [
+     "NE-US"
+    ],
+    "start": 12,
+    "duration": 76,
+    "severity": 0.72,
+    "rigid": 0.0,
+    "reroute": 0.0,
+    "visibility": 0.0,
+    "lp": 0.0,
+    "lp_s": 1.3900426000000152
+   },
+   {
+    "regions": [],
+    "nodes": [
+     "BP-US",
+     "FAB-KR"
+    ],
+    "start": 27,
+    "duration": 31,
+    "severity": 0.79,
+    "rigid": 0.0,
+    "reroute": 0.0,
+    "visibility": 5073882.200791571,
+    "lp": 0.0,
+    "lp_s": 1.291381499999261
+   },
+   {
+    "regions": [
+     "Australia"
+    ],
+    "nodes": [],
+    "start": 18,
+    "duration": 40,
+    "severity": 0.88,
+    "rigid": 0.0,
+    "reroute": 0.0,
+    "visibility": 0.0,
+    "lp": 0.0,
+    "lp_s": 1.3384676999994554
+   },
+   {
+    "regions": [],
+    "nodes": [
+     "BC-CN"
+    ],
+    "start": 18,
+    "duration": 60,
+    "severity": 0.74,
+    "rigid": 12311199.251765016,
+    "reroute": 12215989.43545074,
+    "visibility": 10248178.218313418,
+    "lp": 0.0,
+    "lp_s": 0.9610145000006014
+   },
+   {
+    "regions": [],
+    "nodes": [
+     "ECU-DE",
+     "MO-CN",
+     "CA-KR"
+    ],
+    "start": 23,
+    "duration": 20,
+    "severity": 0.6,
+    "rigid": 0.0,
+    "reroute": 0.0,
+    "visibility": 0.0,
+    "lp": 0.0,
+    "lp_s": 1.3043713000006392
+   },
+   {
+    "regions": [
+     "Korea"
+    ],
+    "nodes": [],
+    "start": 0,
+    "duration": 23,
+    "severity": 0.89,
+    "rigid": 0.0,
+    "reroute": 0.0,
+    "visibility": 0.0,
+    "lp": 0.0,
+    "lp_s": 1.862016400002176
+   },
+   {
+    "regions": [],
+    "nodes": [
+     "BC-CN"
+    ],
+    "start": 10,
+    "duration": 46,
+    "severity": 0.8,
+    "rigid": 6232863.0455071,
+    "reroute": 6111553.907404238,
+    "visibility": 4772280.043123381,
+    "lp": 0.0,
+    "lp_s": 0.9481742999996641
+   },
+   {
+    "regions": [],
+    "nodes": [
+     "CA-KR",
+     "RE-AU",
+     "WF-JP"
+    ],
+    "start": 21,
+    "duration": 50,
+    "severity": 0.95,
+    "rigid": 0.0,
+    "reroute": 0.0,
+    "visibility": 0.0,
+    "lp": 0.0,
+    "lp_s": 1.5200549000001047
+   },
+   {
+    "regions": [
+     "DRC",
+     "Germany"
+    ],
+    "nodes": [],
+    "start": 22,
+    "duration": 26,
+    "severity": 0.83,
+    "rigid": 35441898.35019528,
+    "reroute": 35441898.35019528,
+    "visibility": 35441898.35019528,
+    "lp": 25541898.35019527,
+    "lp_s": 1.202228500002093
+   },
+   {
+    "regions": [
+     "Ukraine"
+    ],
+    "nodes": [],
+    "start": 1,
+    "duration": 29,
+    "severity": 0.84,
+    "rigid": 0.0,
+    "reroute": 0.0,
+    "visibility": 0.0,
+    "lp": 0.0,
+    "lp_s": 1.3923719999984314
+   },
+   {
+    "regions": [],
+    "nodes": [
+     "LT-CN",
+     "PCB-CN",
+     "EV-US"
+    ],
+    "start": 29,
+    "duration": 20,
+    "severity": 0.56,
+    "rigid": 19312746.628085822,
+    "reroute": 19312746.628085822,
+    "visibility": 19312746.628085822,
+    "lp": 3675914.63686629,
+    "lp_s": 1.106047799999942
+   },
+   {
+    "regions": [
+     "Korea",
+     "Japan"
+    ],
+    "nodes": [],
+    "start": 3,
+    "duration": 67,
+    "severity": 0.51,
+    "rigid": 0.0,
+    "reroute": 0.0,
+    "visibility": 0.0,
+    "lp": 0.0,
+    "lp_s": 1.147127599997475
+   },
+   {
+    "regions": [
+     "Japan"
+    ],
+    "nodes": [],
+    "start": 1,
+    "duration": 25,
+    "severity": 0.68,
+    "rigid": 0.0,
+    "reroute": 0.0,
+    "visibility": 0.0,
+    "lp": 0.0,
+    "lp_s": 1.1384655000001658
+   },
+   {
+    "regions": [
+     "DRC",
+     "Japan"
+    ],
+    "nodes": [],
+    "start": 29,
+    "duration": 39,
+    "severity": 0.69,
+    "rigid": 0.0,
+    "reroute": 0.0,
+    "visibility": 0.0,
+    "lp": 0.0,
+    "lp_s": 1.4963042000017595
+   },
+   {
+    "regions": [],
+    "nodes": [
+     "BP-US",
+     "ECU-MX"
+    ],
+    "start": 8,
+    "duration": 16,
+    "severity": 0.79,
+    "rigid": 0.0,
+    "reroute": 0.0,
+    "visibility": 0.0,
+    "lp": 0.0,
+    "lp_s": 1.2901688999991165
+   },
+   {
+    "regions": [],
+    "nodes": [
+     "ECU-MX"
+    ],
+    "start": 19,
+    "duration": 51,
+    "severity": 0.57,
+    "rigid": 0.0,
+    "reroute": 0.0,
+    "visibility": 0.0,
+    "lp": 0.0,
+    "lp_s": 1.2786754999979166
+   },
+   {
+    "regions": [
+     "DRC",
+     "USA"
+    ],
+    "nodes": [],
+    "start": 25,
+    "duration": 43,
+    "severity": 0.95,
+    "rigid": 105429035.05234611,
+    "reroute": 105429035.05234611,
+    "visibility": 105429035.05234611,
+    "lp": 94929035.05234605,
+    "lp_s": 1.1699741000011272
+   },
+   {
+    "regions": [
+     "USA"
+    ],
+    "nodes": [],
+    "start": 29,
+    "duration": 44,
+    "severity": 0.85,
+    "rigid": 94387271.16508183,
+    "reroute": 94387271.16508183,
+    "visibility": 94387271.16508183,
+    "lp": 82207271.16508177,
+    "lp_s": 1.3157928999971773
+   },
+   {
+    "regions": [
+     "Ukraine"
+    ],
+    "nodes": [],
+    "start": 15,
+    "duration": 28,
+    "severity": 0.5,
+    "rigid": 0.0,
+    "reroute": 0.0,
+    "visibility": 0.0,
+    "lp": 0.0,
+    "lp_s": 1.3943615000025602
+   },
+   {
+    "regions": [],
+    "nodes": [
+     "BP-US",
+     "RE-AU",
+     "LT-VN"
+    ],
+    "start": 4,
+    "duration": 51,
+    "severity": 0.56,
+    "rigid": 8067391.183891142,
+    "reroute": 8067391.183891142,
+    "visibility": 8067391.183891142,
+    "lp": 7707391.18389114,
+    "lp_s": 1.2732515999996394
+   },
+   {
+    "regions": [],
+    "nodes": [
+     "MG-CN",
+     "LI-CL",
+     "WF-DE"
+    ],
+    "start": 19,
+    "duration": 36,
+    "severity": 0.56,
+    "rigid": 0.0,
+    "reroute": 0.0,
+    "visibility": 0.0,
+    "lp": 0.0,
+    "lp_s": 1.3645648999990954
+   },
+   {
+    "regions": [
+     "Ukraine",
+     "Korea"
+    ],
+    "nodes": [],
+    "start": 28,
+    "duration": 60,
+    "severity": 0.62,
+    "rigid": 0.0,
+    "reroute": 0.0,
+    "visibility": 0.0,
+    "lp": 0.0,
+    "lp_s": 1.3333136000001105
+   },
+   {
+    "regions": [
+     "Taiwan"
+    ],
+    "nodes": [],
+    "start": 7,
+    "duration": 57,
+    "severity": 0.71,
+    "rigid": 0.0,
+    "reroute": 0.0,
+    "visibility": 0.0,
+    "lp": 0.0,
+    "lp_s": 1.182194499997422
+   },
+   {
+    "regions": [
+     "Mexico"
+    ],
+    "nodes": [],
+    "start": 11,
+    "duration": 63,
+    "severity": 0.58,
+    "rigid": 9402302.090621922,
+    "reroute": 8747049.250967357,
+    "visibility": 1620056.92942078,
+    "lp": 0.0,
+    "lp_s": 1.173422899999423
+   },
+   {
+    "regions": [],
+    "nodes": [
+     "BC-KR"
+    ],
+    "start": 27,
+    "duration": 74,
+    "severity": 0.88,
+    "rigid": 0.0,
+    "reroute": 0.0,
+    "visibility": 0.0,
+    "lp": 0.0,
+    "lp_s": 1.136326600000757
+   },
+   {
+    "regions": [
+     "DRC",
+     "Ukraine"
+    ],
+    "nodes": [],
+    "start": 21,
+    "duration": 23,
+    "severity": 0.62,
+    "rigid": 0.0,
+    "reroute": 0.0,
+    "visibility": 0.0,
+    "lp": 0.0,
+    "lp_s": 1.4085599999998522
+   },
+   {
+    "regions": [],
+    "nodes": [
+     "FAB-US"
+    ],
+    "start": 29,
+    "duration": 42,
+    "severity": 0.61,
+    "rigid": 0.0,
+    "reroute": 0.0,
+    "visibility": 0.0,
+    "lp": 0.0,
+    "lp_s": 1.257835200001864
+   },
+   {
+    "regions": [],
+    "nodes": [
+     "RE-CN",
+     "NE-US",
+     "MEM-US"
+    ],
+    "start": 24,
+    "duration": 42,
+    "severity": 0.94,
+    "rigid": 0.0,
+    "reroute": 0.0,
+    "visibility": 0.0,
+    "lp": 0.0,
+    "lp_s": 1.2449159000025247
+   },
+   {
+    "regions": [],
+    "nodes": [
+     "MG-CN",
+     "MO-DE"
+    ],
+    "start": 28,
+    "duration": 32,
+    "severity": 0.69,
+    "rigid": 0.0,
+    "reroute": 0.0,
+    "visibility": 0.0,
+    "lp": 0.0,
+    "lp_s": 1.3036451000007219
+   },
+   {
+    "regions": [
+     "Japan",
+     "Ukraine"
+    ],
+    "nodes": [],
+    "start": 16,
+    "duration": 22,
+    "severity": 0.93,
+    "rigid": 0.0,
+    "reroute": 0.0,
+    "visibility": 0.0,
+    "lp": 0.0,
+    "lp_s": 1.428488900000957
+   },
+   {
+    "regions": [],
+    "nodes": [
+     "MG-CN",
+     "LI-CL",
+     "CO-CD"
+    ],
+    "start": 17,
+    "duration": 38,
+    "severity": 0.99,
+    "rigid": 0.0,
+    "reroute": 0.0,
+    "visibility": 0.0,
+    "lp": 0.0,
+    "lp_s": 1.3443167000004905
+   },
+   {
+    "regions": [
+     "USA"
+    ],
+    "nodes": [],
+    "start": 10,
+    "duration": 43,
+    "severity": 0.56,
+    "rigid": 50122063.42961125,
+    "reroute": 50122063.42961125,
+    "visibility": 50122063.42961125,
+    "lp": 45922063.429611236,
+    "lp_s": 1.397208700000192
+   },
+   {
+    "regions": [
+     "Germany"
+    ],
+    "nodes": [],
+    "start": 0,
+    "duration": 27,
+    "severity": 0.65,
+    "rigid": 24229558.96174542,
+    "reroute": 24229558.96174542,
+    "visibility": 24229558.96174542,
+    "lp": 24229558.96174542,
+    "lp_s": 1.2791553999995813
+   },
+   {
+    "regions": [
+     "Vietnam"
+    ],
+    "nodes": [],
+    "start": 5,
+    "duration": 42,
+    "severity": 0.98,
+    "rigid": 15634531.037353678,
+    "reroute": 15634531.037353678,
+    "visibility": 15634531.037353678,
+    "lp": 15184531.037353678,
+    "lp_s": 1.116257500001666
+   },
+   {
+    "regions": [
+     "Japan",
+     "Australia"
+    ],
+    "nodes": [],
+    "start": 8,
+    "duration": 57,
+    "severity": 0.61,
+    "rigid": 0.0,
+    "reroute": 0.0,
+    "visibility": 0.0,
+    "lp": 0.0,
+    "lp_s": 1.5292201000011119
+   },
+   {
+    "regions": [],
+    "nodes": [
+     "BC-CN",
+     "MO-DE",
+     "LT-CN"
+    ],
+    "start": 0,
+    "duration": 61,
+    "severity": 0.74,
+    "rigid": 31379733.86868052,
+    "reroute": 31379733.86868052,
+    "visibility": 31379733.86868052,
+    "lp": 31379733.868680518,
+    "lp_s": 1.1907941999998002
+   },
+   {
+    "regions": [
+     "Australia",
+     "Vietnam"
+    ],
+    "nodes": [],
+    "start": 11,
+    "duration": 71,
+    "severity": 0.95,
+    "rigid": 27148241.040694945,
+    "reroute": 27148241.040694945,
+    "visibility": 27148241.040694945,
+    "lp": 26158241.040694937,
+    "lp_s": 1.2567412000025797
+   },
+   {
+    "regions": [],
+    "nodes": [
+     "ECU-DE",
+     "NE-US",
+     "WF-JP"
+    ],
+    "start": 14,
+    "duration": 70,
+    "severity": 0.83,
+    "rigid": 5111353.646206854,
+    "reroute": 4759738.695323677,
+    "visibility": 0.0,
+    "lp": 0.0,
+    "lp_s": 1.3950629999999364
+   },
+   {
+    "regions": [
+     "USA"
+    ],
+    "nodes": [],
+    "start": 10,
+    "duration": 40,
+    "severity": 0.99,
+    "rigid": 103001737.1170479,
+    "reroute": 103001737.1170479,
+    "visibility": 103001737.1170479,
+    "lp": 98801737.1170479,
+    "lp_s": 1.1697373999995762
+   },
+   {
+    "regions": [
+     "Chile",
+     "USA"
+    ],
+    "nodes": [],
+    "start": 26,
+    "duration": 60,
+    "severity": 0.7,
+    "rigid": 102326627.03271915,
+    "reroute": 102326627.03271915,
+    "visibility": 102326627.03271915,
+    "lp": 91406627.03271922,
+    "lp_s": 1.3954992999970273
+   },
+   {
+    "regions": [
+     "China"
+    ],
+    "nodes": [],
+    "start": 21,
+    "duration": 75,
+    "severity": 0.6,
+    "rigid": 26708875.432034455,
+    "reroute": 26708875.432034455,
+    "visibility": 26708875.432034455,
+    "lp": 23873875.432034433,
+    "lp_s": 1.0408042999988538
+   },
+   {
+    "regions": [],
+    "nodes": [
+     "BP-MX",
+     "MB-CN",
+     "MEM-US"
+    ],
+    "start": 24,
+    "duration": 68,
+    "severity": 0.76,
+    "rigid": 11712622.293748848,
+    "reroute": 11537770.127356058,
+    "visibility": 10552772.391232511,
+    "lp": 1185865.2596818306,
+    "lp_s": 1.0973894000017026
+   },
+   {
+    "regions": [],
+    "nodes": [
+     "EV-US",
+     "MG-JP",
+     "BP-DE"
+    ],
+    "start": 21,
+    "duration": 66,
+    "severity": 0.56,
+    "rigid": 83288113.56650978,
+    "reroute": 83288113.56650978,
+    "visibility": 83288113.56650978,
+    "lp": 74468113.5665098,
+    "lp_s": 1.2243818000024476
+   },
+   {
+    "regions": [
+     "Vietnam",
+     "Korea"
+    ],
+    "nodes": [],
+    "start": 15,
+    "duration": 37,
+    "severity": 0.59,
+    "rigid": 5696543.484470037,
+    "reroute": 5696543.484470037,
+    "visibility": 5696543.484470037,
+    "lp": 4346543.484470041,
+    "lp_s": 1.2227563000014925
+   },
+   {
+    "regions": [],
+    "nodes": [
+     "LT-VN",
+     "ECU-DE"
+    ],
+    "start": 24,
+    "duration": 46,
+    "severity": 0.7,
+    "rigid": 10486060.590570025,
+    "reroute": 10486060.590570025,
+    "visibility": 10486060.590570025,
+    "lp": 8326060.590570023,
+    "lp_s": 1.1277622999987216
+   },
+   {
+    "regions": [],
+    "nodes": [
+     "FAB-TW"
+    ],
+    "start": 21,
+    "duration": 61,
+    "severity": 0.78,
+    "rigid": 0.0,
+    "reroute": 0.0,
+    "visibility": 0.0,
+    "lp": 0.0,
+    "lp_s": 1.2371358999989752
+   },
+   {
+    "regions": [],
+    "nodes": [
+     "MG-CN",
+     "LT-VN"
+    ],
+    "start": 22,
+    "duration": 39,
+    "severity": 0.59,
+    "rigid": 6243500.899145218,
+    "reroute": 6243500.899145218,
+    "visibility": 6243500.899145218,
+    "lp": 4263500.899145211,
+    "lp_s": 1.2545011000001978
+   },
+   {
+    "regions": [],
+    "nodes": [
+     "CA-CN",
+     "FAB-KR",
+     "MEM-US"
+    ],
+    "start": 15,
+    "duration": 24,
+    "severity": 0.52,
+    "rigid": 0.0,
+    "reroute": 0.0,
+    "visibility": 0.0,
+    "lp": 0.0,
+    "lp_s": 1.289518899997347
+   },
+   {
+    "regions": [],
+    "nodes": [
+     "MG-CN",
+     "ECU-MX"
+    ],
+    "start": 11,
+    "duration": 70,
+    "severity": 0.63,
+    "rigid": 24339366.016656738,
+    "reroute": 23833195.820739865,
+    "visibility": 16382361.245546235,
+    "lp": 0.0,
+    "lp_s": 1.2712406999999075
+   },
+   {
+    "regions": [
+     "USA"
+    ],
+    "nodes": [],
+    "start": 9,
+    "duration": 63,
+    "severity": 0.92,
+    "rigid": 155476125.28176716,
+    "reroute": 155476125.28176716,
+    "visibility": 155476125.28176716,
+    "lp": 151696125.2817672,
+    "lp_s": 1.3654545999997936
+   },
+   {
+    "regions": [
+     "Ukraine",
+     "Taiwan"
+    ],
+    "nodes": [],
+    "start": 6,
+    "duration": 33,
+    "severity": 0.87,
+    "rigid": 0.0,
+    "reroute": 0.0,
+    "visibility": 0.0,
+    "lp": 0.0,
+    "lp_s": 1.1528052000030584
+   },
+   {
+    "regions": [],
+    "nodes": [
+     "WF-JP",
+     "MB-VN",
+     "CA-KR"
+    ],
+    "start": 17,
+    "duration": 75,
+    "severity": 0.64,
+    "rigid": 0.0,
+    "reroute": 0.0,
+    "visibility": 0.0,
+    "lp": 0.0,
+    "lp_s": 1.270853399997577
+   },
+   {
+    "regions": [],
+    "nodes": [
+     "RE-CN"
+    ],
+    "start": 18,
+    "duration": 74,
+    "severity": 0.89,
+    "rigid": 0.0,
+    "reroute": 0.0,
+    "visibility": 0.0,
+    "lp": 0.0,
+    "lp_s": 1.3895116000021517
+   },
+   {
+    "regions": [
+     "DRC",
+     "Korea"
+    ],
+    "nodes": [],
+    "start": 5,
+    "duration": 35,
+    "severity": 0.87,
+    "rigid": 0.0,
+    "reroute": 0.0,
+    "visibility": 0.0,
+    "lp": 0.0,
+    "lp_s": 1.0535206999993534
+   },
+   {
+    "regions": [],
+    "nodes": [
+     "NE-UA"
+    ],
+    "start": 27,
+    "duration": 53,
+    "severity": 0.51,
+    "rigid": 0.0,
+    "reroute": 0.0,
+    "visibility": 0.0,
+    "lp": 0.0,
+    "lp_s": 1.4102750000020023
+   },
+   {
+    "regions": [
+     "Chile"
+    ],
+    "nodes": [],
+    "start": 13,
+    "duration": 35,
+    "severity": 0.51,
+    "rigid": 0.0,
+    "reroute": 0.0,
+    "visibility": 0.0,
+    "lp": 0.0,
+    "lp_s": 1.3469197000013082
+   },
+   {
+    "regions": [],
+    "nodes": [
+     "WF-DE",
+     "NE-US",
+     "CA-CN"
+    ],
+    "start": 4,
+    "duration": 76,
+    "severity": 0.68,
+    "rigid": 0.0,
+    "reroute": 0.0,
+    "visibility": 0.0,
+    "lp": 0.0,
+    "lp_s": 1.095996300002298
+   },
+   {
+    "regions": [
+     "DRC"
+    ],
+    "nodes": [],
+    "start": 12,
+    "duration": 79,
+    "severity": 0.68,
+    "rigid": 0.0,
+    "reroute": 0.0,
+    "visibility": 0.0,
+    "lp": 0.0,
+    "lp_s": 1.2895574000031047
+   },
+   {
+    "regions": [
+     "Mexico",
+     "Vietnam"
+    ],
+    "nodes": [],
+    "start": 4,
+    "duration": 36,
+    "severity": 0.61,
+    "rigid": 5834663.710972907,
+    "reroute": 5834663.710972907,
+    "visibility": 5834663.710972907,
+    "lp": 5474663.710972905,
+    "lp_s": 1.2666647999976703
+   },
+   {
+    "regions": [
+     "Germany",
+     "DRC"
+    ],
+    "nodes": [],
+    "start": 29,
+    "duration": 70,
+    "severity": 0.81,
+    "rigid": 95231847.78488299,
+    "reroute": 95231847.78488299,
+    "visibility": 95231847.78488299,
+    "lp": 82181847.78488302,
+    "lp_s": 1.132471799999621
+   },
+   {
+    "regions": [
+     "Mexico",
+     "Japan"
+    ],
+    "nodes": [],
+    "start": 5,
+    "duration": 15,
+    "severity": 0.69,
+    "rigid": 0.0,
+    "reroute": 0.0,
+    "visibility": 0.0,
+    "lp": 0.0,
+    "lp_s": 1.778940899999725
+   },
+   {
+    "regions": [
+     "Korea"
+    ],
+    "nodes": [],
+    "start": 13,
+    "duration": 56,
+    "severity": 0.59,
+    "rigid": 0.0,
+    "reroute": 0.0,
+    "visibility": 0.0,
+    "lp": 0.0,
+    "lp_s": 1.4555828000011388
+   },
+   {
+    "regions": [
+     "Australia",
+     "Ukraine"
+    ],
+    "nodes": [],
+    "start": 24,
+    "duration": 36,
+    "severity": 0.67,
+    "rigid": 0.0,
+    "reroute": 0.0,
+    "visibility": 0.0,
+    "lp": 0.0,
+    "lp_s": 1.4151036999974167
+   },
+   {
+    "regions": [
+     "Ukraine"
+    ],
+    "nodes": [],
+    "start": 5,
+    "duration": 41,
+    "severity": 0.94,
+    "rigid": 0.0,
+    "reroute": 0.0,
+    "visibility": 0.0,
+    "lp": 0.0,
+    "lp_s": 1.5469034000016109
+   },
+   {
+    "regions": [],
+    "nodes": [
+     "MG-JP"
+    ],
+    "start": 5,
+    "duration": 27,
+    "severity": 0.91,
+    "rigid": 0.0,
+    "reroute": 0.0,
+    "visibility": 0.0,
+    "lp": 0.0,
+    "lp_s": 1.4148069999973814
+   },
+   {
+    "regions": [],
+    "nodes": [
+     "MEM-US",
+     "NE-UA"
+    ],
+    "start": 13,
+    "duration": 18,
+    "severity": 0.95,
+    "rigid": 0.0,
+    "reroute": 0.0,
+    "visibility": 0.0,
+    "lp": 0.0,
+    "lp_s": 1.5214922000013757
+   }
+  ]
+ },
+ "exposure": {
+  "rows": [
+   {
+    "node": "FAB-TW",
+    "item": "logic_chip",
+    "region": "Taiwan",
+    "tier": 3,
+    "ttr_days": 180,
+    "tts_days": 96.8194580078125,
+    "pi_usd": 115285304.34782612,
+    "spend_usd": 31930594.594594594,
+    "rei": 1.0,
+    "tts_sim_days": 57.0
+   },
+   {
+    "node": "MEM-KR",
+    "item": "memory_chip",
+    "region": "Korea",
+    "tier": 3,
+    "ttr_days": 120,
+    "tts_days": 47.496337890625,
+    "pi_usd": 81540000.0,
+    "spend_usd": 20182066.666666664,
+    "rei": 0.7072887603608738,
+    "tts_sim_days": 36.0
+   },
+   {
+    "node": "EV-US",
+    "item": "ev",
+    "region": "USA",
+    "tier": 1,
+    "ttr_days": 30,
+    "tts_days": 4.544677734375,
+    "pi_usd": 74760000.0,
+    "spend_usd": 792050000.0,
+    "rei": 0.6484781423176224,
+    "tts_sim_days": 4.0
+   },
+   {
+    "node": "EV-DE",
+    "item": "ev",
+    "region": "Germany",
+    "tier": 1,
+    "ttr_days": 30,
+    "tts_days": 4.7674560546875,
+    "pi_usd": 56700000.0,
+    "spend_usd": 565750000.0,
+    "rei": 0.4918233101847136,
+    "tts_sim_days": 4.0
+   },
+   {
+    "node": "BC-CN",
+    "item": "battery_cell",
+    "region": "China",
+    "tier": 3,
+    "ttr_days": 90,
+    "tts_days": 66.031494140625,
+    "pi_usd": 28241057.471264362,
+    "spend_usd": 62552888.88888888,
+    "rei": 0.24496667316814774,
+    "tts_sim_days": 27.0
+   },
+   {
+    "node": "WF-JP",
+    "item": "wafer",
+    "region": "Japan",
+    "tier": 4,
+    "ttr_days": 120,
+    "tts_days": 102.210693359375,
+    "pi_usd": 23385155.503329396,
+    "spend_usd": 183157000.0,
+    "rei": 0.20284593631096537,
+    "tts_sim_days": 60.0
+   },
+   {
+    "node": "LT-CN",
+    "item": "laptop",
+    "region": "China",
+    "tier": 1,
+    "ttr_days": 21,
+    "tts_days": 5.7476806640625,
+    "pi_usd": 13005000.0,
+    "spend_usd": 221920000.0,
+    "rei": 0.11280709257411288,
+    "tts_sim_days": 5.0
+   },
+   {
+    "node": "LT-VN",
+    "item": "laptop",
+    "region": "Vietnam",
+    "tier": 1,
+    "ttr_days": 21,
+    "tts_days": 5.970458984375,
+    "pi_usd": 6750000.0,
+    "spend_usd": 116800000.0,
+    "rei": 0.05855039406960876,
+    "tts_sim_days": 6.0
+   },
+   {
+    "node": "LI-CL",
+    "item": "lithium",
+    "region": "Chile",
+    "tier": 4,
+    "ttr_days": 60,
+    "tts_days": 184.3267822265625,
+    "pi_usd": 0.0,
+    "spend_usd": 9134826.923076922,
+    "rei": 0.0,
+    "tts_sim_days": 97.0
+   },
+   {
+    "node": "LI-AU",
+    "item": "lithium",
+    "region": "Australia",
+    "tier": 4,
+    "ttr_days": 60,
+    "tts_days": 265.37353515625,
+    "pi_usd": 0.0,
+    "spend_usd": 6698873.076923076,
+    "rei": 0.0,
+    "tts_sim_days": 140.0
+   },
+   {
+    "node": "CO-CD",
+    "item": "cobalt",
+    "region": "DRC",
+    "tier": 4,
+    "ttr_days": 75,
+    "tts_days": 95.7501220703125,
+    "pi_usd": 0.0,
+    "spend_usd": 10555800.0,
+    "rei": 0.0,
+    "tts_sim_days": 49.0
+   },
+   {
+    "node": "RE-CN",
+    "item": "rare_earth",
+    "region": "China",
+    "tier": 4,
+    "ttr_days": 90,
+    "tts_days": 205.758056640625,
+    "pi_usd": 0.0,
+    "spend_usd": 8259428.571428571,
+    "rei": 0.0,
+    "tts_sim_days": 142.0
+   },
+   {
+    "node": "RE-AU",
+    "item": "rare_earth",
+    "region": "Australia",
+    "tier": 4,
+    "ttr_days": 90,
+    "tts_days": null,
+    "pi_usd": 0.0,
+    "spend_usd": 1376571.4285714284,
+    "rei": 0.0,
+    "tts_sim_days": null
+   },
+   {
+    "node": "WF-DE",
+    "item": "wafer",
+    "region": "Germany",
+    "tier": 4,
+    "ttr_days": 120,
+    "tts_days": null,
+    "pi_usd": 0.0,
+    "spend_usd": 49311499.99999999,
+    "rei": 0.0,
+    "tts_sim_days": null
+   },
+   {
+    "node": "NE-UA",
+    "item": "neon",
+    "region": "Ukraine",
+    "tier": 4,
+    "ttr_days": 150,
+    "tts_days": 210.12451171875,
+    "pi_usd": 0.0,
+    "spend_usd": 893520.0,
+    "rei": 0.0,
+    "tts_sim_days": 141.0
+   },
+   {
+    "node": "NE-US",
+    "item": "neon",
+    "region": "USA",
+    "tier": 4,
+    "ttr_days": 150,
+    "tts_days": null,
+    "pi_usd": 0.0,
+    "spend_usd": 372300.0,
+    "rei": 0.0,
+    "tts_sim_days": null
+   },
+   {
+    "node": "CA-CN",
+    "item": "cathode",
+    "region": "China",
+    "tier": 3,
+    "ttr_days": 60,
+    "tts_days": 87.1954345703125,
+    "pi_usd": 0.0,
+    "spend_usd": 49846833.33333333,
+    "rei": 0.0,
+    "tts_sim_days": 45.0
+   },
+   {
+    "node": "CA-KR",
+    "item": "cathode",
+    "region": "Korea",
+    "tier": 3,
+    "ttr_days": 60,
+    "tts_days": 215.82763671875,
+    "pi_usd": 0.0,
+    "spend_usd": 24923416.666666664,
+    "rei": 0.0,
+    "tts_sim_days": 112.0
+   },
+   {
+    "node": "BC-KR",
+    "item": "battery_cell",
+    "region": "Korea",
+    "tier": 3,
+    "ttr_days": 90,
+    "tts_days": 169.6234130859375,
+    "pi_usd": 0.0,
+    "spend_usd": 31276444.44444444,
+    "rei": 0.0,
+    "tts_sim_days": 71.0
+   },
+   {
+    "node": "BC-JP",
+    "item": "battery_cell",
+    "region": "Japan",
+    "tier": 3,
+    "ttr_days": 90,
+    "tts_days": null,
+    "pi_usd": 0.0,
+    "spend_usd": 11728666.666666664,
+    "rei": 0.0,
+    "tts_sim_days": null
+   },
+   {
+    "node": "MG-CN",
+    "item": "magnet",
+    "region": "China",
+    "tier": 3,
+    "ttr_days": 60,
+    "tts_days": 104.705810546875,
+    "pi_usd": 0.0,
+    "spend_usd": 9211546.391752576,
+    "rei": 0.0,
+    "tts_sim_days": 62.0
+   },
+   {
+    "node": "MG-JP",
+    "item": "magnet",
+    "region": "Japan",
+    "tier": 3,
+    "ttr_days": 60,
+    "tts_days": null,
+    "pi_usd": 0.0,
+    "spend_usd": 1300453.6082474226,
+    "rei": 0.0,
+    "tts_sim_days": null
+   },
+   {
+    "node": "FAB-KR",
+    "item": "logic_chip",
+    "region": "Korea",
+    "tier": 3,
+    "ttr_days": 180,
+    "tts_days": null,
+    "pi_usd": 0.0,
+    "spend_usd": 6842270.270270269,
+    "rei": 0.0,
+    "tts_sim_days": null
+   },
+   {
+    "node": "FAB-US",
+    "item": "logic_chip",
+    "region": "USA",
+    "tier": 3,
+    "ttr_days": 180,
+    "tts_days": null,
+    "pi_usd": 0.0,
+    "spend_usd": 3421135.1351351347,
+    "rei": 0.0,
+    "tts_sim_days": null
+   },
+   {
+    "node": "MEM-US",
+    "item": "memory_chip",
+    "region": "USA",
+    "tier": 3,
+    "ttr_days": 120,
+    "tts_days": null,
+    "pi_usd": 0.0,
+    "spend_usd": 3104933.3333333326,
+    "rei": 0.0,
+    "tts_sim_days": 299.0
+   },
+   {
+    "node": "PCB-CN",
+    "item": "pcb",
+    "region": "China",
+    "tier": 3,
+    "ttr_days": 21,
+    "tts_days": 72.982177734375,
+    "pi_usd": 0.0,
+    "spend_usd": 5405318.18181818,
+    "rei": 0.0,
+    "tts_sim_days": 41.0
+   },
+   {
+    "node": "PCB-VN",
+    "item": "pcb",
+    "region": "Vietnam",
+    "tier": 3,
+    "ttr_days": 21,
+    "tts_days": 261.4080810546875,
+    "pi_usd": 0.0,
+    "spend_usd": 2522481.8181818174,
+    "rei": 0.0,
+    "tts_sim_days": 136.0
+   },
+   {
+    "node": "BP-US",
+    "item": "battery_pack",
+    "region": "USA",
+    "tier": 2,
+    "ttr_days": 45,
+    "tts_days": 87.1063232421875,
+    "pi_usd": 0.0,
+    "spend_usd": 172179310.3448276,
+    "rei": 0.0,
+    "tts_sim_days": 32.0
+   },
+   {
+    "node": "BP-DE",
+    "item": "battery_pack",
+    "region": "Germany",
+    "tier": 2,
+    "ttr_days": 45,
+    "tts_days": 152.469482421875,
+    "pi_usd": 0.0,
+    "spend_usd": 129134482.75862068,
+    "rei": 0.0,
+    "tts_sim_days": 41.0
+   },
+   {
+    "node": "BP-MX",
+    "item": "battery_pack",
+    "region": "Mexico",
+    "tier": 2,
+    "ttr_days": 45,
+    "tts_days": 203.262939453125,
+    "pi_usd": 0.0,
+    "spend_usd": 114786206.89655171,
+    "rei": 0.0,
+    "tts_sim_days": 61.0
+   },
+   {
+    "node": "MO-CN",
+    "item": "motor",
+    "region": "China",
+    "tier": 2,
+    "ttr_days": 45,
+    "tts_days": 77.6605224609375,
+    "pi_usd": 0.0,
+    "spend_usd": 77917894.73684211,
+    "rei": 0.0,
+    "tts_sim_days": 30.0
+   },
+   {
+    "node": "MO-DE",
+    "item": "motor",
+    "region": "Germany",
+    "tier": 2,
+    "ttr_days": 45,
+    "tts_days": null,
+    "pi_usd": 0.0,
+    "spend_usd": 35962105.2631579,
+    "rei": 0.0,
+    "tts_sim_days": 48.0
+   },
+   {
+    "node": "ECU-MX",
+    "item": "ecu",
+    "region": "Mexico",
+    "tier": 2,
+    "ttr_days": 30,
+    "tts_days": 50.8380126953125,
+    "pi_usd": 0.0,
+    "spend_usd": 32564347.826086957,
+    "rei": 0.0,
+    "tts_sim_days": 19.0
+   },
+   {
+    "node": "ECU-DE",
+    "item": "ecu",
+    "region": "Germany",
+    "tier": 2,
+    "ttr_days": 30,
+    "tts_days": 169.48974609375,
+    "pi_usd": 0.0,
+    "spend_usd": 17367652.173913043,
+    "rei": 0.0,
+    "tts_sim_days": 39.0
+   },
+   {
+    "node": "MB-CN",
+    "item": "mainboard",
+    "region": "China",
+    "tier": 2,
+    "ttr_days": 30,
+    "tts_days": 35.020751953125,
+    "pi_usd": 0.0,
+    "spend_usd": 84679999.99999999,
+    "rei": 0.0,
+    "tts_sim_days": 25.0
+   },
+   {
+    "node": "MB-VN",
+    "item": "mainboard",
+    "region": "Vietnam",
+    "tier": 2,
+    "ttr_days": 30,
+    "tts_days": 119.1864013671875,
+    "pi_usd": 0.0,
+    "spend_usd": 42339999.99999999,
+    "rei": 0.0,
+    "tts_sim_days": 72.0
+   }
+  ],
+  "spearman_spend_rei": 0.5041375249110591,
+  "top_rei": [
+   "FAB-TW",
+   "MEM-KR",
+   "EV-US",
+   "EV-DE",
+   "BC-CN",
+   "WF-JP",
+   "LT-CN",
+   "LT-VN"
+  ],
+  "low_spend_high_impact": [
+   "FAB-TW",
+   "MEM-KR",
+   "BC-CN"
+  ],
+  "median_spend": 28099930.555555552,
+  "tts_sim_over_lp": {
+   "median": 0.5275582582775974,
+   "min": 0.2301024156259453,
+   "max": 1.004947863422613,
+   "nodes": 27
+  }
+ },
+ "montecarlo": {
+  "scenarios": 10000,
+  "days": 180,
+  "seconds": 19.127529899999598,
+  "scenarios_per_s": 522.8066588985026,
+  "policies": {
+   "rigid": {
+    "mean": 681753.4757722206,
+    "var95": 2509335.444653296,
+    "cvar95": 13018349.6239089,
+    "p_loss": 0.0766,
+    "ci95": {
+     "mean": [
+      593815.9904192477,
+      772449.3707070176
+     ],
+     "var95": [
+      2000934.217847194,
+      3100429.564100848
+     ],
+     "cvar95": [
+      11442737.68887688,
+      14677974.532396339
+     ]
+    }
+   },
+   "reroute": {
+    "mean": 683304.8062555239,
+    "var95": 2492906.528837313,
+    "cvar95": 13053046.152062466,
+    "p_loss": 0.0765,
+    "ci95": {
+     "mean": [
+      596232.7435757488,
+      773925.3436481617
+     ],
+     "var95": [
+      2000934.217847194,
+      3101072.6448917286
+     ],
+     "cvar95": [
+      11450521.802136,
+      14751621.120696094
+     ]
+    }
+   },
+   "visibility": {
+    "mean": 645433.8786691308,
+    "var95": 2400135.653430321,
+    "cvar95": 12325907.291038254,
+    "p_loss": 0.0759,
+    "ci95": {
+     "mean": [
+      566912.9428884799,
+      727657.9867124548
+     ],
+     "var95": [
+      1956513.4309843625,
+      3062114.4881661525
+     ],
+     "cvar95": [
+      10901089.130504595,
+      13892369.356319277
+     ]
+    }
+   }
+  },
+  "convergence": [
+   {
+    "n": 100,
+    "cvar95": 30340731.517696712,
+    "lo": 3659800.58600774,
+    "hi": 64162787.79299019
+   },
+   {
+    "n": 151,
+    "cvar95": 22072284.5621813,
+    "lo": 4069426.906556888,
+    "hi": 49453824.28378468
+   },
+   {
+    "n": 231,
+    "cvar95": 19011217.342724863,
+    "lo": 4165848.4927933994,
+    "hi": 34267033.74835266
+   },
+   {
+    "n": 351,
+    "cvar95": 19430463.707121935,
+    "lo": 8003356.614636536,
+    "hi": 34685862.26549931
+   },
+   {
+    "n": 533,
+    "cvar95": 16792277.728082716,
+    "lo": 5833132.03615406,
+    "hi": 26617450.81533673
+   },
+   {
+    "n": 811,
+    "cvar95": 20685140.47930564,
+    "lo": 11523175.8166794,
+    "hi": 32349407.853262365
+   },
+   {
+    "n": 1232,
+    "cvar95": 17096495.23547141,
+    "lo": 11553245.713716889,
+    "hi": 22411855.124501333
+   },
+   {
+    "n": 1873,
+    "cvar95": 15308388.623641208,
+    "lo": 10813338.449887795,
+    "hi": 19994013.876254693
+   },
+   {
+    "n": 2848,
+    "cvar95": 14596666.096857848,
+    "lo": 11220083.90441854,
+    "hi": 17716343.21836459
+   },
+   {
+    "n": 4328,
+    "cvar95": 13279941.24965301,
+    "lo": 11204002.90419377,
+    "hi": 15582760.972377717
+   },
+   {
+    "n": 6579,
+    "cvar95": 12614191.441768302,
+    "lo": 10818643.100934833,
+    "hi": 14302731.925477346
+   },
+   {
+    "n": 10000,
+    "cvar95": 13053046.152062466,
+    "lo": 11414312.849848583,
+    "hi": 14714089.93717194
+   }
+  ],
+  "hist": [
+   3959.4939307061168,
+   4629247.967532231,
+   9254536.441133756,
+   13879824.914735282,
+   18505113.388336804,
+   23130401.861938328,
+   27755690.335539855,
+   32380978.80914138,
+   37006267.2827429,
+   41631555.75634443,
+   46256844.22994595,
+   50882132.70354748,
+   55507421.177149005,
+   60132709.650750525,
+   64757998.12435205,
+   69383286.59795359,
+   74008575.07155511,
+   78633863.54515663,
+   83259152.01875816,
+   87884440.49235968,
+   92509728.9659612,
+   97135017.43956274,
+   101760305.91316426,
+   106385594.38676578,
+   111010882.86036731,
+   115636171.33396883,
+   120261459.80757035,
+   124886748.28117187,
+   129512036.75477341,
+   134137325.22837493,
+   138762613.70197645
+  ],
+  "alert_sweep": [
+   {
+    "alert_days": 0,
+    "cvar95": 14279526.371577984,
+    "mean": 747591.3203551304
+   },
+   {
+    "alert_days": 5,
+    "cvar95": 13759190.320343712,
+    "mean": 720983.1774319023
+   },
+   {
+    "alert_days": 10,
+    "cvar95": 13295436.633504251,
+    "mean": 697558.2658111824
+   },
+   {
+    "alert_days": 15,
+    "cvar95": 13301033.69108235,
+    "mean": 697838.1186900875
+   },
+   {
+    "alert_days": 20,
+    "cvar95": 13305935.954522425,
+    "mean": 698771.3410766255
+   },
+   {
+    "alert_days": 30,
+    "cvar95": 13939495.71722459,
+    "mean": 732413.0585513742
+   },
+   {
+    "alert_days": 45,
+    "cvar95": 17412345.354276404,
+    "mean": 910030.3995154712
+   },
+   {
+    "alert_days": 60,
+    "cvar95": 20208009.08627871,
+    "mean": 1072202.7987706233
+   }
+  ],
+  "marginal_by_region": {
+   "China": 4212017.109235669,
+   "USA": 3648811.1977806743,
+   "Taiwan": 1293163.9450755871,
+   "Germany": 1227492.0585658741,
+   "Japan": 1043936.0730637839,
+   "DRC": 702084.0759535795,
+   "Australia": 512994.419698184,
+   "Vietnam": 475710.49799237074,
+   "Chile": -56809.02690065268,
+   "Ukraine": -59651.75009242527,
+   "Korea": -143012.52763570275,
+   "Mexico": -185111.2820909649
+  }
+ },
+ "bullwhip": {
+  "by_tier": {
+   "2": 13.945811026446048,
+   "3": 25.99558668578243,
+   "4": 300.541464395422
+  },
+  "by_node": {
+   "LI-CL": 600.4320034988588,
+   "LI-AU": 600.4320034988588,
+   "CO-CD": 573.1552370392748,
+   "RE-CN": 300.5414643954221,
+   "RE-AU": 300.541464395422,
+   "WF-JP": 79.23721667705853,
+   "WF-DE": 79.23721667705853,
+   "NE-UA": 263.18561856947,
+   "NE-US": 263.1856185694702,
+   "CA-CN": 91.72787973443396,
+   "CA-KR": 91.72787973443396,
+   "BC-CN": 32.99142146965629,
+   "BC-KR": 32.99142146965629,
+   "BC-JP": 32.991421469656295,
+   "MG-CN": 104.27044439501617,
+   "MG-JP": 104.2704443950161,
+   "FAB-TW": 18.99975190190857,
+   "FAB-KR": 18.999751901908574,
+   "FAB-US": 18.999751901908574,
+   "MEM-KR": 15.201132286792895,
+   "MEM-US": 15.201132286792891,
+   "PCB-CN": 17.811625595270108,
+   "PCB-VN": 17.81162559527011,
+   "BP-US": 13.945811026446046,
+   "BP-DE": 13.945811026446043,
+   "BP-MX": 13.945811026446048,
+   "MO-CN": 27.776232868011235,
+   "MO-DE": 27.77623286801124,
+   "ECU-MX": 16.206948398341044,
+   "ECU-DE": 16.20694839834103,
+   "MB-CN": 3.7680834307782165,
+   "MB-VN": 3.7680834307782165
+  },
+  "demand_cv": 0.15
+ },
+ "mitigation": {
+  "budget": 2000000.0,
+  "in_sample": 1000,
+  "out_of_sample": 10000,
+  "search_s": 180.497656800002,
+  "greedy_plan": [
+   {
+    "node": "CO-CD",
+    "add_days": 7.0,
+    "annual_cost": 50610.0,
+    "cvar_before": 11697655.393215442,
+    "cvar_after": 10551947.795030275
+   },
+   {
+    "node": "CO-CD",
+    "add_days": 7.0,
+    "annual_cost": 50610.0,
+    "cvar_before": 10551947.795030275,
+    "cvar_after": 9945669.634615336
+   },
+   {
+    "node": "LT-CN",
+    "add_days": 7.0,
+    "annual_cost": 1064000.0,
+    "cvar_before": 9945669.634615336,
+    "cvar_after": 6149276.465811114
+   },
+   {
+    "node": "FAB-US",
+    "add_days": 7.0,
+    "annual_cost": 16402.7027027027,
+    "cvar_before": 6149276.465811114,
+    "cvar_after": 6104611.310075932
+   },
+   {
+    "node": "FAB-KR",
+    "add_days": 7.0,
+    "annual_cost": 32805.4054054054,
+    "cvar_before": 6104611.310075932,
+    "cvar_after": 6042696.350779458
+   },
+   {
+    "node": "FAB-US",
+    "add_days": 7.0,
+    "annual_cost": 16402.7027027027,
+    "cvar_before": 6042696.350779458,
+    "cvar_after": 6011937.552583629
+   },
+   {
+    "node": "FAB-US",
+    "add_days": 7.0,
+    "annual_cost": 16402.7027027027,
+    "cvar_before": 6011937.552583629,
+    "cvar_after": 5988845.218050341
+   },
+   {
+    "node": "CO-CD",
+    "add_days": 7.0,
+    "annual_cost": 50610.0,
+    "cvar_before": 5988845.218050341,
+    "cvar_after": 5943548.37991962
+   },
+   {
+    "node": "FAB-US",
+    "add_days": 7.0,
+    "annual_cost": 16402.7027027027,
+    "cvar_before": 5943548.37991962,
+    "cvar_after": 5937267.451369034
+   },
+   {
+    "node": "FAB-US",
+    "add_days": 7.0,
+    "annual_cost": 16402.7027027027,
+    "cvar_before": 5937267.451369034,
+    "cvar_after": 5936215.080294203
+   }
+  ],
+  "greedy_path": [
+   {
+    "step": 0,
+    "cvar95": 11697655.393215442,
+    "spent": 0.0
+   },
+   {
+    "step": 1,
+    "cvar95": 10551947.795030275,
+    "spent": 50610.0
+   },
+   {
+    "step": 2,
+    "cvar95": 9945669.634615336,
+    "spent": 101220.0
+   },
+   {
+    "step": 3,
+    "cvar95": 6149276.465811114,
+    "spent": 1165220.0
+   },
+   {
+    "step": 4,
+    "cvar95": 6104611.310075932,
+    "spent": 1181622.7027027027
+   },
+   {
+    "step": 5,
+    "cvar95": 6042696.350779458,
+    "spent": 1214428.1081081082
+   },
+   {
+    "step": 6,
+    "cvar95": 6011937.552583629,
+    "spent": 1230830.810810811
+   },
+   {
+    "step": 7,
+    "cvar95": 5988845.218050341,
+    "spent": 1247233.5135135136
+   },
+   {
+    "step": 8,
+    "cvar95": 5943548.37991962,
+    "spent": 1297843.5135135136
+   },
+   {
+    "step": 9,
+    "cvar95": 5937267.451369034,
+    "spent": 1314246.2162162163
+   },
+   {
+    "step": 10,
+    "cvar95": 5936215.080294203,
+    "spent": 1330648.918918919
+   }
+  ],
+  "by_spend_nodes": [
+   "WF-JP",
+   "BC-JP",
+   "LT-CN"
+  ],
+  "results": {
+   "none": {
+    "cvar95": 13144712.518159676,
+    "mean": 683618.30294307,
+    "spent": 0.0
+   },
+   "risk_greedy": {
+    "cvar95": 7289063.774118438,
+    "mean": 364453.18870592234,
+    "spent": 1330648.918918919,
+    "reduction": 5855648.744041238,
+    "reduction_ci": [
+     4963791.836291584,
+     6852831.4586175345
+    ],
+    "per_dollar": 4.400596326188458
+   },
+   "by_spend": {
+    "cvar95": 8871150.802931711,
+    "mean": 443557.54014658596,
+    "spent": 1998383.3333333333,
+    "reduction": 4273561.715227965,
+    "reduction_ci": [
+     3872231.3772490392,
+     4693786.185771678
+    ],
+    "per_dollar": 2.138509486115259
+   },
+   "uniform": {
+    "cvar95": 10946634.19789272,
+    "mean": 554849.2200344501,
+    "spent": 2000000.0,
+    "reduction": 2198078.3202669565,
+    "reduction_ci": [
+     1856038.5408683612,
+     2561424.5022391174
+    ],
+    "per_dollar": 1.0990391601334781
+   }
+  }
+ },
+ "scaling": [
+  {
+   "nodes": 171,
+   "edges": 551,
+   "buffers": 253,
+   "aggregate_lp_s": 0.006944500000827247,
+   "dynamic_lp_s": 0.30051370000001043,
+   "dynamic_lp_vars": 34590,
+   "sim_scenarios_per_s": 180.7189179272658
+  },
+  {
+   "nodes": 318,
+   "edges": 1094,
+   "buffers": 514,
+   "aggregate_lp_s": 0.011452500002633315,
+   "dynamic_lp_s": 0.6132658999995328,
+   "dynamic_lp_vars": 67650,
+   "sim_scenarios_per_s": 59.48640213714266
+  },
+  {
+   "nodes": 645,
+   "edges": 2161,
+   "buffers": 922,
+   "aggregate_lp_s": 0.018205500000476604,
+   "dynamic_lp_s": 1.3501421000000846,
+   "dynamic_lp_vars": 131520,
+   "sim_scenarios_per_s": 25.070827280760184
+  },
+  {
+   "nodes": 1242,
+   "edges": 4210,
+   "buffers": 1925,
+   "aggregate_lp_s": 0.03429919999689446,
+   "dynamic_lp_s": 3.1110672000031627,
+   "dynamic_lp_vars": 258780,
+   "sim_scenarios_per_s": 9.699300538821403
+  }
+ ],
+ "network": {
+  "nodes": 36,
+  "edges": 93,
+  "buffers": 42,
+  "regions": 12,
+  "daily_revenue": 6495000.0
+ },
+ "seconds": 569.0178020000021
+}

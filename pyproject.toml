@@ -1,13 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
 [project]
 name = "nexusrisk"
-version = "0.1.0"
-description = "Supply-chain shock propagation: time-to-survive LPs, cascade simulation, Monte Carlo CVaR"
+version = "0.2.0"
+description = "Multi-tier supply-chain risk: time-to-survive LPs, a vectorised disruption simulator with a provable LP bound, Monte Carlo CVaR and buffer planning"
 requires-python = ">=3.10"
 dependencies = ["numpy>=1.26", "scipy>=1.11"]
 
 [project.optional-dependencies]
 ui = ["fastapi>=0.110", "uvicorn>=0.29", "pydantic>=2"]
 dev = ["pytest>=8"]
+
+[tool.setuptools]
+packages = ["nexusrisk"]
 
 [tool.pytest.ini_options]
 pythonpath = ["."]

@@ -8,6 +8,7 @@ venv/
 .blackbox/
 zoo/
 results/*.json
+!results/bench.json
 !results/.gitkeep
 web/node_modules/
 web/dist/

@@ -13,7 +13,7 @@ import { Progress } from "@/components/ui/progress"
 import { cn } from "@/lib/utils"
 import { TIERS, usd, type Exposure, type Frame, type NetNode, type Network } from "@/lib/api"
 
-export type Lens = "exposure" | "cascade" | "montecarlo"
+export type Lens = "exposure" | "cascade" | "montecarlo" | "buffers"
 type TagData = { n: NetNode; rei?: Exposure; stock?: number; hit: boolean; picked: boolean; lens: Lens }
 type TagNode = Node<TagData, "tag">
 type LabelNode = Node<{ label: string }, "label">
@@ -75,6 +75,31 @@ const TierLabel = memo(function TierLabel({ data }: NodeProps<LabelNode>) {
 
 const nodeTypes = { tag: Tag, label: TierLabel }
 
+const STAGES = ["Raw materials", "Refining", "Components", "Modules", "Assembly"]
+
+/** Column per facility: raw materials first, final assembly last, everything else just left of its nearest customer. */
+function stages(net: Network): Map<string, number> {
+  const customers = new Map<string, string[]>(net.nodes.map((n) => [n.id, []]))
+  net.edges.forEach(([s, t]) => customers.get(s)!.push(t))
+  const tier = new Map(net.nodes.map((n) => [n.id, n.tier]))
+  const hops = new Map<string, number>()
+  const toEnd = (id: string): number => {
+    if (!hops.has(id)) { const cs = customers.get(id)!; hops.set(id, cs.length ? 1 + Math.max(...cs.map(toEnd)) : 0) }
+    return hops.get(id)!
+  }
+  const last = Math.max(...net.nodes.map((n) => toEnd(n.id)))
+  const col = new Map<string, number>()
+  const place = (id: string): number => {
+    if (!col.has(id)) {
+      const cs = customers.get(id)!
+      col.set(id, tier.get(id) === 4 ? 0 : cs.length ? Math.min(...cs.map(place)) - 1 : last)
+    }
+    return col.get(id)!
+  }
+  net.nodes.forEach((n) => place(n.id))
+  return col
+}
+
 export function TierMap({ net, rei, frame, hit, picked, lens, onPick }: {
   net: Network
   rei: Map<string, Exposure>
@@ -84,23 +109,25 @@ export function TierMap({ net, rei, frame, hit, picked, lens, onPick }: {
   lens: Lens
   onPick: (id: string) => void
 }) {
-  // layout once per network
+  // layout once per network. Columns are production stages, not data tiers: a facility sits one
+  // column left of its nearest customer, raw materials as late as possible, assembly flush right.
   const pos = useMemo(() => {
+    const stage = stages(net)
     const g = new graphlib.Graph()
-    g.setGraph({ rankdir: "LR", nodesep: 6, ranksep: 64, marginx: 16, marginy: 16 })
+    g.setGraph({ rankdir: "LR", nodesep: 6, ranksep: 56, marginx: 16, marginy: 16 })
     g.setDefaultEdgeLabel(() => ({}))
     net.nodes.forEach((n) => g.setNode(n.id, { width: W, height: H }))
-    net.edges.forEach(([s, t]) => g.setEdge(s, t))
+    net.edges.forEach(([s, t]) => g.setEdge(s, t, { minlen: Math.max(1, stage.get(t)! - stage.get(s)!) }))
     layout(g)
     const p = new Map(net.nodes.map((n) => { const q = g.node(n.id); return [n.id, { x: q.x - W / 2, y: q.y - H / 2 }] }))
     const top = Math.min(...[...p.values()].map((v) => v.y))
-    const tierX = new Map<number, number>()
-    net.nodes.forEach((n) => tierX.set(n.tier, p.get(n.id)!.x))
-    return { p, top, tierX }
+    const colX = new Map<number, number>()
+    net.nodes.forEach((n) => colX.set(stage.get(n.id)!, p.get(n.id)!.x))
+    return { p, top, colX }
   }, [net])
 
   const nodes = useMemo<(TagNode | LabelNode)[]>(() => [
-    ...[...pos.tierX.entries()].map(([tier, x]): LabelNode => ({ id: `tier-${tier}`, type: "label", position: { x, y: pos.top - 30 }, data: { label: TIERS[tier] }, selectable: false, draggable: false })),
+    ...[...pos.colX.entries()].map(([c, x]): LabelNode => ({ id: `col-${c}`, type: "label", position: { x, y: pos.top - 30 }, data: { label: STAGES[c] ?? `Stage ${c + 1}` }, selectable: false, draggable: false })),
     ...net.nodes.map((n): TagNode => ({
       id: n.id, type: "tag", width: W, height: H, position: pos.p.get(n.id)!, draggable: false,
       data: { n, rei: rei.get(n.id), stock: frame?.stock[n.id], hit: hit.has(n.id), picked: picked.has(n.id), lens },
