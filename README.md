@@ -63,3 +63,5 @@ Dev mode: `uvicorn server:app --port 8003` plus `cd web && npm run dev` (Vite pr
 ## Resume bullets (draft; fill in the X's)
 - Built **NexusRisk**, a multi-tier supply-chain risk engine combining **Time-to-Survive / Risk-Exposure LPs** (HiGHS), a daily **disruption-cascade simulator**, and **Monte Carlo CVaR** under correlated regional hazards. Identified X "low-spend, high-impact" single points of failure invisible to spend-based ranking.
 - Quantified the value of sourcing agility (LP bound vs. behavioural simulation gap of X% of lost revenue). A greedy buffer optimiser with common random numbers cut CVaR95 by X% for $X/yr of holding cost.
+
+_Last reviewed: 2026-12-08_
